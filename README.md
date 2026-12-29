@@ -1,26 +1,21 @@
-# ELIPSE DS — versão web
+# ELIPSE DS
 
-Esta pasta contém a edição estática do ELIPSE DS pronta para GitHub Pages.
+**App:** https://admpatosdeminas-hue.github.io/elipse-ds/
 
-## Como funciona
+Organize PDFs de RH no navegador. O ELIPSE DS reconhece Folha de Ponto, Contracheque, VR e VT, revisa orientação e separa páginas por colaborador.
 
-- O app abre sem um servidor de aplicação ou banco compartilhado.
-- Na primeira abertura, cada navegador cria seu próprio perfil local. O perfil e a senha ficam guardados nesse navegador; não são contas válidas em outros aparelhos.
-- Histórico, colaboradores e configurações também são locais. Limpar os dados do navegador pode apagá-los. Use as opções de exportação do app para manter uma cópia de segurança.
-- Os PDFs são lidos e processados no navegador. O app não envia os arquivos para um servidor próprio. As bibliotecas de PDF, OCR e planilhas são carregadas de CDNs públicos, então o navegador precisa de internet para usá-las.
-- A tela de perfil local serve para organizar o uso no aparelho. Ela não é uma barreira de segurança para uma conta central nem protege o app contra alguém com acesso ao navegador.
+## Dados e perfis
 
-## Publicar no GitHub Pages
+O app é estático: não tem servidor de aplicação nem banco compartilhado. Cada navegador cria seus perfis locais e guarda ali histórico, colaboradores e configurações. Esses dados não sincronizam entre pessoas ou aparelhos. A senha local organiza o uso no aparelho, mas não é uma conta central do site.
 
-1. Crie um repositório chamado `elipse-ds` no GitHub e deixe-o público.
-2. Envie `index.html`, `.nojekyll` e este `README.md` para a raiz do repositório.
-3. Abra **Settings → Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**.
-5. Selecione a branch `main` e a pasta `/(root)`, depois salve.
-6. O GitHub mostrará o endereço publicado, normalmente `https://SEU-USUARIO.github.io/elipse-ds/`.
+Os PDFs são processados no navegador, sem envio para um servidor próprio. As bibliotecas de PDF, OCR e planilhas são carregadas de CDNs públicos, então o navegador precisa de internet.
 
-O GitHub Pages gratuito exige um repositório público. Isso torna o código da página visível a qualquer pessoa. Não envie PDFs, cadastros reais de colaboradores, senhas ou exportações de dados para esse repositório.
+## Google e mecanismos de busca
+
+`robots.txt` permite o rastreamento e aponta para `sitemap.xml`. A página contém título, descrição e URL canônica em português. O sitemap ajuda o Google a descobrir o endereço, mas não garante indexação nem posição nos resultados.
+
+Para pedir rastreamento e acompanhar a indexação, adicione `https://admpatosdeminas-hue.github.io/elipse-ds/` como propriedade de prefixo de URL no Google Search Console, confirme a propriedade e envie `https://admpatosdeminas-hue.github.io/elipse-ds/sitemap.xml`.
 
 ## Atualizações
 
-Para atualizar o app, substitua `index.html` no repositório e salve a alteração em `main`. O GitHub Pages publica a nova versão automaticamente. Não coloque backups nem PDFs de RH no repositório.
+Substitua `index.html` na branch `main` e salve a alteração. O GitHub Pages publica a nova versão automaticamente. O repositório é público; não envie PDFs de RH, cadastros reais de colaboradores, senhas ou exportações de dados para ele.

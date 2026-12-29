@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://admpatosdeminas-hue.github.io/elipse-ds/sitemap.xml
